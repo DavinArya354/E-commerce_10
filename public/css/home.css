@@ -161,6 +161,20 @@ body.home-page {
     border-color: var(--accent-hover);
 }
 
+.home-page .hero .btn-lg {
+    border-radius: .65rem;
+}
+
+.home-page .filter-card,
+.home-page .product-card {
+    overflow: hidden;
+    border-radius: .75rem;
+}
+
+.home-page .form-select {
+    border-radius: .5rem;
+}
+
 .home-page .product-card .btn {
     border-radius: 50rem;
 }
@@ -204,6 +218,7 @@ body.home-page {
     width: 100%;
     height: auto;
     object-fit: contain;
+    border-radius: .5rem;
 }
 
 .home-page .product-category {
