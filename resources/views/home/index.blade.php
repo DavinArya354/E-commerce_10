@@ -12,7 +12,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('css/home.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/navbar.css') }}">
 </head>
 <body class="home-page" id="top">
     @include('template.navbar')
@@ -103,7 +102,7 @@
                                         <h4 class="product-price fw-bold mt-auto">
                                             Rp{{ number_format($product['price'], 0, ',', '.') }}
                                         </h4>
-                                        <a class="btn btn-primary w-100 mt-3" href="#product-list">
+                                        <a class="btn btn-outline-primary w-100 mt-3" href="{{ route('products.show', $product['id']) }}">
                                             <i class="bi bi-eye me-1" aria-hidden="true"></i>Detail Produk
                                         </a>
                                         <form method="post" action="{{ route('cart.update') }}">
